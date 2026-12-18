@@ -46,10 +46,10 @@
 ### 🤖 [Tarwix](https://github.com/nishuiiitbh/Tarwix): multi-agent AI platform
 `MERN` `LangGraph` `LangChain` `RAG` `Qdrant` `Redis` `Docker` `AWS`
 
-- AI features for chat, code/PDF/PPT generation, image generation and web search
-- RAG pipeline that stores and searches embeddings in a Qdrant vector DB
-- Redis caching for repeated queries, JWT-protected REST APIs, and streaming responses
-- Services containerised with Docker and deployed on AWS
+- A LangGraph router sends each request to one of 8 agents: chat, web search, coding, PDF RAG, PDF/PPT generation and image analysis
+- RAG pipeline that stores and searches PDF embeddings in a Qdrant vector DB
+- Microservices (auth, chat, agent, billing) behind an Express API gateway, with Redis-backed sessions
+- Every service is a Docker image, built by GitHub Actions and pushed to AWS ECR; generated files are stored on S3
 
 ### 💬 [Talkify](https://github.com/nishuiiitbh/Talkify): real-time chat app
 `React` `Node.js` `Express` `MongoDB` `Socket.io` `Redux Toolkit` `Cloudinary`
